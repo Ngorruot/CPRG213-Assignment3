@@ -1,0 +1,122 @@
+/* /styles/styles.css
+   CSS validates (W3C CSS Validator). Organized by sections, minimal repetition.
+*/
+:root {
+  --bg: #0f172a;
+  --surface: #111827;
+  --card: #111827;
+  --text: #e5e7eb;
+  --muted: #9ca3af;
+  --primary: #60a5fa;
+  --primary-contrast: #0b1220;
+  --ring: #93c5fd;
+  --shadow: 0 10px 25px rgba(0,0,0,.25);
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  color: var(--text);
+  background: linear-gradient(180deg,#0b0f1e 0%, #0f172a 100%);
+  font: 16px/1.5 system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+}
+
+img { max-width: 100%; height: auto; }
+
+.container { width: min(100%, 1000px); margin: 0 auto; padding: 1rem; }
+
+.site-header {
+  position: sticky; top: 0; z-index: 10;
+  background: rgba(15, 23, 42, .8); backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(255,255,255,.08);
+}
+
+.brand { display:flex; gap:.6rem; align-items:center; color:var(--text); text-decoration:none; font-weight:600; }
+.brand img { filter: drop-shadow(0 4px 12px rgba(0,0,0,.45)); }
+
+.nav { list-style: none; display: flex; gap: 1rem; padding: 0; margin: 0; }
+.nav a { color: var(--muted); text-decoration: none; padding: .5rem .75rem; border-radius: .75rem; }
+.nav a[aria-current="page"], .nav a:hover, .nav a:focus { color: var(--text); background: rgba(255,255,255,.05); outline: none; }
+
+.hero {
+  background: radial-gradient(1000px 400px at 10% 10%, rgba(96,165,250,.2), transparent), radial-gradient(800px 300px at 90% 10%, rgba(236,72,153,.15), transparent);
+  border-bottom: 1px solid rgba(255,255,255,.08);
+}
+.hero h1 { font-size: clamp(2rem, 4vw, 3rem); margin: 1rem 0 .5rem; }
+.hero p { color: var(--muted); max-width: 60ch; }
+
+.button {
+  display: inline-block;
+  padding: .75rem 1rem;
+  border-radius: .9rem;
+  background: var(--primary);
+  color: var(--primary-contrast);
+  text-decoration: none;
+  font-weight: 600;
+  border: 0;
+  cursor: pointer;
+  box-shadow: var(--shadow);
+}
+.button:hover, .button:focus { filter: brightness(1.1); outline: 2px solid var(--ring); outline-offset: 2px; }
+.button-secondary { background: rgba(255,255,255,.08); color: var(--text); box-shadow: none; }
+
+.features { display:grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; padding-block: 2rem; }
+.card {
+  padding: 1rem;
+  border-radius: 1rem;
+  background: rgba(255,255,255,.04);
+  border: 1px solid rgba(255,255,255,.08);
+  box-shadow: var(--shadow);
+}
+
+fieldset { border: 1px solid rgba(255,255,255,.12); border-radius: 1rem; padding: 1rem; margin-bottom: 1rem; }
+legend { padding: 0 .5rem; color: var(--muted); }
+label { display:block; margin-bottom:.25rem; }
+
+.field { margin-bottom: 1rem; }
+input[type="text"], input[type="email"], select, textarea {
+  width: 100%;
+  background: rgba(255,255,255,.06);
+  color: var(--text);
+  border: 1px solid rgba(255,255,255,.18);
+  padding: .65rem .75rem;
+  border-radius: .75rem;
+}
+input:focus, select:focus, textarea:focus { outline: 2px solid var(--ring); outline-offset: 2px; }
+
+.checkbox { display:flex; align-items:center; gap:.5rem; }
+.checkbox input { width: 1.15rem; height: 1.15rem; }
+
+.days { display: grid; grid-template-columns: repeat(7, 1fr); gap: .5rem; }
+.day {
+  appearance: none;
+  background: rgba(255,255,255,.06);
+  color: var(--text);
+  border: 1px solid rgba(255,255,255,.18);
+  padding: .75rem .5rem;
+  border-radius: .75rem;
+  cursor: pointer;
+}
+.day:hover { border-color: var(--ring); }
+.day[aria-pressed="true"], .day.selected {
+  background: rgba(96,165,250,.25);
+  border-color: var(--primary);
+}
+
+.controls { margin-top: .5rem; }
+
+.total {
+  display: inline-block;
+  margin-top: .5rem;
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+.errors { color: #fecaca; background: rgba(239,68,68,.15); border: 1px solid rgba(239,68,68,.25); padding: .5rem .75rem; border-radius: .75rem; display:none; }
+.errors ul { margin: .25rem 0 0 1.25rem; }
+.success { color: #bbf7d0; }
+
+.site-footer { border-top: 1px solid rgba(255,255,255,.08); margin-top: 2rem; }
+.site-footer .container { display:flex; align-items:center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.credit { color: var(--muted); font-size: .9rem; }

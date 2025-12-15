@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Willow Workspaces — Contact</title>
+  <meta name="description" content="Send us a message about bookings, rates, or amenities." />
+  <link rel="stylesheet" href="/styles/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a href="/" class="brand">
+        <img src="/images/logo.svg" alt="Willow Workspaces logo" width="36" height="36" />
+        <span>Willow Workspaces</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav">
+          <li><a href="/">Home</a></li>
+          <li><a href="/pages/booking.html">Bookings</a></li>
+          <li><a href="/pages/contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content" class="container">
+    <h1>Contact us</h1>
+    <form id="contact-form" novalidate>
+      <div class="field">
+        <label for="name">Full name</label>
+        <input id="name" name="name" type="text" autocomplete="name" required />
+      </div>
+      <div class="field">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" required />
+      </div>
+      <div class="field">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="6" minlength="10" maxlength="1000" required></textarea>
+      </div>
+      <div class="field checkbox">
+        <input id="newsletter" name="newsletter" type="checkbox" />
+        <label for="newsletter">Send me occasional updates</label>
+      </div>
+
+      <div id="form-errors" class="errors" role="alert" aria-live="polite"></div>
+      <button type="submit" class="button">Send message</button>
+      <p id="form-success" class="success" hidden>Thanks! Your message has been sent.</p>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>&copy; <span id="year"></span> Willow Workspaces</small>
+      <p class="credit">Hand icons created by berkahicon — Flaticon</p>
+    </div>
+  </footer>
+
+  <script src="/scripts/main.js" defer></script>
+  <script src="/scripts/contact.js" defer></script>
+</body>
+</html>

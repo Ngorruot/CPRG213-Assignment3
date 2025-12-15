@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Willow Workspaces — Home</title>
+  <meta name="description" content="Simple three-page site demonstrating CSS and JavaScript with booking and contact interactions." />
+  <link rel="stylesheet" href="styles/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a href="/" class="brand">
+        <img src="images/logo.svg" alt="Willow Workspaces logo" width="36" height="36" />
+        <span>Willow Workspaces</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav">
+          <li><a href="/" aria-current="page">Home</a></li>
+          <li><a href="/pages/booking.html">Bookings</a></li>
+          <li><a href="/pages/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero">
+      <div class="container">
+        <h1>Quiet desks. Bright ideas.</h1>
+        <p>Reserve a desk by the half- or full-day. Simple pricing. No long-term commitments.</p>
+        <p><a class="button" href="/pages/booking.html">Book a day</a></p>
+      </div>
+    </section>
+
+    <section class="features container">
+      <article class="card">
+        <h2>Flexible rates</h2>
+        <p>Choose a half-day or full-day that fits your schedule and budget.</p>
+      </article>
+      <article class="card">
+        <h2>Central location</h2>
+        <p>Steps from transit, coffee, and green space for quick breaks.</p>
+      </article>
+      <article class="card">
+        <h2>Fast Wi‑Fi</h2>
+        <p>Reliable, speedy internet so you can focus on getting work done.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>&copy; <span id="year"></span> Willow Workspaces</small>
+      <p class="credit">Hand icons created by berkahicon — Flaticon</p>
+    </div>
+  </footer>
+
+  <script src="scripts/main.js" defer></script>
+</body>
+</html>
